@@ -1,1 +1,1 @@
-Welcome to the go-vite wiki!
+Welcome to the vite [wiki](https://vite.wiki/)!
